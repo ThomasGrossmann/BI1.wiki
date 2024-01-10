@@ -1,4 +1,4 @@
-# Choices
+## Choices
 For the technologies, we had limited choices and constraints such as not working in duo and not working on the same Provider using the same langage as another student in the class.
 
 The 3 Image Analysis Providers were Google (Google Vision), Amazon (Rekognition) and Microsoft (Azure AI Vision). After some time to overview the documentation of the 3 Providers we had to choose one.
